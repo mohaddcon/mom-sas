@@ -1,0 +1,1 @@
+C:\Users\madmin\food-ordering-app\bin\Microsoft.NodejsTools.WebRole.dll
