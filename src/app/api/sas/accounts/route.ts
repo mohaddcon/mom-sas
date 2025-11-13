@@ -1,6 +1,8 @@
+
 import { NextResponse } from 'next/server';
 import { db } from '@/lib/prisma';
 
+export const dynamic = 'force-dynamic';
 export async function GET() {
   try {
     const accounts = await db.account.findMany({ select: { id: true, provider: true, providerAccountId: true, userId: true }, orderBy: { provider: 'asc' } });

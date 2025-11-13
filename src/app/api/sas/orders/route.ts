@@ -1,3 +1,4 @@
+
 import { NextResponse } from "next/server";
 import { getServerSession } from "next-auth";
 import { authOptions } from "@/server/auth";
@@ -11,7 +12,7 @@ export async function POST(req: Request) {
 
     // Extract shipment fields from body
     const {
-      hipno,
+      shipno,
       pickupLocation,
       deliveryLocation,
       productId,
@@ -64,7 +65,7 @@ export async function PUT(req: Request) {
 
     const {
       id,
-      hipno,
+      shipno,
       pickupLocation,
       deliveryLocation,
       productId,

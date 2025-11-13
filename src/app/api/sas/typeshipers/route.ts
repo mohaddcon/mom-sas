@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { db } from '@/lib/prisma';
-
+export const dynamic = 'force-dynamic';
 export async function GET() {
   try {
     const typeshipers = await db.typeshiper.findMany({ select: { id: true, name: true }, orderBy: { name: 'asc' } });
